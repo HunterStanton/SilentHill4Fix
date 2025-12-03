@@ -1,0 +1,9 @@
+build/
+bin/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+*.opendb
+.vs/
